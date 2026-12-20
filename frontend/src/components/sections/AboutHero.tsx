@@ -111,8 +111,8 @@ export function AboutHero() {
                 Generative Engine Optimization, Core Web Vitals, structured data,
                 JavaScript SEO, and full-stack development. Instead of stopping at
                 recommendations, I investigate the underlying issue and help implement
-                practical solutions across Next.js, Django, Laravel, PHP, and related web
-                technologies.
+                practical solutions across Next.js, Django, Laravel, FastAPI, Vue.js,
+                WordPress, PHP, and related web technologies.
               </p>
             </motion.div>
 
@@ -131,7 +131,7 @@ export function AboutHero() {
               </span>
               <span className="flex items-center gap-1.5">
                 <Briefcase className="h-4 w-4 text-primary" />
-                5+ Years Experience
+                2+ Years in SEO &amp; Development
               </span>
             </motion.div>
 
@@ -144,10 +144,10 @@ export function AboutHero() {
               className="grid grid-cols-2 sm:grid-cols-4 gap-3"
             >
               {[
-                { value: "5+", label: "Years Exp." },
+                { value: "2+", label: "Years Exp." },
                 { value: "40-60%", label: "Organic Growth" },
-                { value: "100%", label: "CWV Pass" },
-                { value: "4+", label: "Companies" },
+                { value: "100%", label: "CWV Pass Rate" },
+                { value: "4", label: "Companies" },
               ].map((stat) => (
                 <div
                   key={stat.label}

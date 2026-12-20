@@ -57,7 +57,7 @@ export function AboutProfessionalProfile() {
               "Website architecture and internal linking",
               "Google Search Console analysis",
               "SEO-friendly web development",
-              "Django and Laravel development",
+              "Django, FastAPI, and Laravel development",
               "Code-level SEO implementation",
             ].map((item, i) => (
               <motion.div

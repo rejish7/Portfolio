@@ -16,7 +16,7 @@ export const homepageFaqs = [
   {
     question: "What is AEO (Answer Engine Optimization)?",
     answer:
-      "AEO is the practice of optimizing your website to appear in AI-powered search results like ChatGPT Search, Perplexity, and Google AI Overviews. Rejish Khanal is a leading AEO expert in Nepal.",
+      "AEO is the practice of optimizing your website to appear in AI-powered search results like ChatGPT Search, Perplexity, and Google AI Overviews. Rejish Khanal is an AEO expert in Nepal.",
   },
   {
     question: "What is GEO (Generative Engine Optimization)?",
@@ -31,7 +31,7 @@ export const homepageFaqs = [
   {
     question: "How long does a technical SEO audit take?",
     answer:
-      "A typical technical SEO audit takes 3-7 days depending on website size. Rejish Khanal provides a detailed report with prioritized fixes.",
+      "A standard technical SEO audit takes five to seven business days depending on website size and complexity. Rejish Khanal provides a detailed report with prioritized fixes.",
   },
   {
     question: "What industries do you work with?",

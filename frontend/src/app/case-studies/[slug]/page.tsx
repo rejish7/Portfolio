@@ -139,19 +139,19 @@ const caseStudies: Record<string, CaseStudy> = {
       height: 1106,
     },
     overview:
-      "A consumer e-commerce store with a large, fast-growing catalogue was publishing more products every week but search visibility was flat. Crawl budget was being burned on parameter and facet URLs, category pages cannibalised each other, and the product template was too heavy for mobile. Over a 90-day engagement we rebuilt the technical foundation, restructured the category and product pages around real search demand, and instrumented everything in Google Search Console so every change could be measured.",
+      "A consumer e-commerce store with a large, fast-growing catalogue was publishing more products every week but search visibility was flat. Crawl budget was being burned on parameter and facet URLs, category pages cannibalized each other, and the product template was too heavy for mobile. Over a 90-day engagement we rebuilt the technical foundation, restructured the category and product pages around real search demand, and instrumented everything in Google Search Console so every change could be measured.",
     challenge:
       "The store was losing impressions to itself. Faceted navigation and URL parameters created thousands of near-duplicate pages, the same head term was targeted by several categories at once, and new products were discovered but not indexed. On top of that, the product template shipped render-blocking JavaScript and uncompressed imagery, so Core Web Vitals failed on mobile, the exact device where most of the store's demand lives.",
     challengePoints: [
-      "Thousands of parameterised and faceted URLs duplicating category content and splitting crawl budget.",
-      "Category and product pages competing for the same head terms (keyword cannibalisation).",
+      "Thousands of parameterized and faceted URLs duplicating category content and splitting crawl budget.",
+      "Category and product pages competing for the same head terms (keyword cannibalization).",
       "New SKUs stuck in “Discovered – currently not indexed” for weeks after launch.",
       "Mobile LCP well above 4s on category and product templates.",
       "No Product, Offer or Review structured data, so no rich results.",
       "Guides and blog posts published with no internal links to revenue pages.",
     ],
     solution:
-      "We treated the store as a system rather than a checklist. First we mapped crawl behaviour and consolidated duplicate clusters behind canonical rules and robots directives, then rebuilt the XML sitemap around indexable templates only. Second we fixed the front end: code-splitting, preloaded hero images, AVIF/WebP conversion and deferred third-party scripts brought the templates back inside Core Web Vitals thresholds. Third we rewrote the on-page layer: one primary query per URL, unique intros for the top 40 categories, and Product, Offer, AggregateRating and BreadcrumbList JSON-LD across the catalogue. Finally we built a hub-and-spoke internal linking model so guides fed categories and categories fed bestsellers.",
+      "We treated the store as a system rather than a checklist. First we mapped crawl behavior and consolidated duplicate clusters behind canonical rules and robots directives, then rebuilt the XML sitemap around indexable templates only. Second we fixed the front end: code-splitting, preloaded hero images, AVIF/WebP conversion and deferred third-party scripts brought the templates back inside Core Web Vitals thresholds. Third we rewrote the on-page layer: one primary query per URL, unique intros for the top 40 categories, and Product, Offer, AggregateRating and BreadcrumbList JSON-LD across the catalogue. Finally we built a hub-and-spoke internal linking model so guides fed categories and categories fed bestsellers.",
     approach: [
       {
         title: "Crawl & Duplicate Analysis",
@@ -181,7 +181,7 @@ const caseStudies: Record<string, CaseStudy> = {
       "Mobile LCP work: preloaded heroes, AVIF/WebP, deferred non-critical JavaScript",
       "Unique intro copy and heading hierarchy on the top 40 category pages",
       "Internal-linking hubs connecting guides → categories → bestsellers",
-      "Cannibalisation resolved so each URL owns exactly one primary query",
+      "Cannibalization resolved so each URL owns exactly one primary query",
       "Weekly GSC reporting cadence by page type, query group and device",
     ],
     results:
@@ -235,7 +235,7 @@ const caseStudies: Record<string, CaseStudy> = {
       height: 1110,
     },
     overview:
-      "A service business relying on referrals wanted a predictable inbound channel. Its website ranked for a handful of brand terms and nothing else: service pages were thin and interchangeable, blog posts were published without a structure, and Google had no clear entity to associate with the business. Over 90 days we rebuilt the site's information architecture around the way clients actually search, gave every service a dedicated optimised page, and used topic clusters and schema to make the offering explicit to search engines.",
+      "A service business relying on referrals wanted a predictable inbound channel. Its website ranked for a handful of brand terms and nothing else: service pages were thin and interchangeable, blog posts were published without a structure, and Google had no clear entity to associate with the business. Over 90 days we rebuilt the site's information architecture around the way clients actually search, gave every service a dedicated optimized page, and used topic clusters and schema to make the offering explicit to search engines.",
     challenge:
       "One page was trying to serve five different services, so it could not rank well for any of them. Location and entity signals were missing, structured data was absent, and the blog operated as a silo with no links to the pages that generate enquiries. Most queries sat between positions 11 and 20 (visible, but rarely clicked) and the site's average CTR suffered as a result.",
     challengePoints: [
@@ -247,7 +247,7 @@ const caseStudies: Record<string, CaseStudy> = {
       "Inconsistent business details across the site and third-party directories.",
     ],
     solution:
-      "We split the offering into one dedicated, fully optimised page per service, each with its own search-intent-led copy, FAQ section and Service schema. A hub page and topic cluster structure then connected informational articles to those money pages, so every post passed internal-link equity where it converts. Entity signals were tightened (consistent business details, Organization and LocalBusiness markup, and a clear heading hierarchy) while the template was slimmed down to fix mobile performance.",
+      "We split the offering into one dedicated, fully optimized page per service, each with its own search-intent-led copy, FAQ section and Service schema. A hub page and topic cluster structure then connected informational articles to those money pages, so every post passed internal-link equity where it converts. Entity signals were tightened (consistent business details, Organization and LocalBusiness markup, and a clear heading hierarchy) while the template was slimmed down to fix mobile performance.",
     approach: [
       {
         title: "Intent & Gap Audit",
@@ -262,7 +262,7 @@ const caseStudies: Record<string, CaseStudy> = {
       {
         title: "Service Pages & Entity Schema",
         description:
-          "Wrote intent-led copy for each service, added FAQs and Service, FAQPage and LocalBusiness JSON-LD, and normalised business details sitewide.",
+          "Wrote intent-led copy for each service, added FAQs and Service, FAQPage and LocalBusiness JSON-LD, and normalized business details sitewide.",
       },
       {
         title: "Content Clusters & Measurement",
@@ -271,7 +271,7 @@ const caseStudies: Record<string, CaseStudy> = {
       },
     ],
     implementation: [
-      "One dedicated, fully optimised landing page per service",
+      "One dedicated, fully optimized landing page per service",
       "Service, FAQPage and LocalBusiness structured data sitewide",
       "Topic cluster hub with internal links from articles to service pages",
       "Unique title tags and meta descriptions aligned to search intent",
@@ -718,7 +718,7 @@ export default async function CaseStudyPage({
           </h2>
           <p className="text-muted-foreground mb-7 max-w-2xl mx-auto">
             Send me your URL and I&apos;ll review your technical SEO, Core Web
-            Vitals and search visibility, with a prioritised action list.
+            Vitals and search visibility, with a prioritized action list.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/free-seo-review">

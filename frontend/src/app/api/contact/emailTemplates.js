@@ -34,7 +34,7 @@ const clientConfirmationTemplate = (name, message) => `
                 Thank You, ${name}! 👋
               </h2>
               <p style="margin:0;color:#475569;font-size:15px;line-height:1.7;">
-                I've received your message and truly appreciate you reaching out. I typically respond within <strong style="color:#1a1a2e;">24 hours</strong>.
+                I've received your message and truly appreciate you reaching out. I typically respond within <strong style="color:#1a1a2e;">24 to 48 hours</strong>.
               </p>
             </td>
           </tr>
@@ -278,7 +278,7 @@ const notificationTemplate = (name, email, message) => `
 
 const clientConfirmationText = (name, message) => `Hi ${name},
 
-Thank you for reaching out! I've received your message and typically respond within 24 hours.
+Thank you for reaching out! I've received your message and typically respond within 24 to 48 hours.
 
 Your message:
 ${message}

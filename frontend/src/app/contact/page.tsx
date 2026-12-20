@@ -76,7 +76,7 @@ const contactInfo = [
   {
     icon: Phone,
     label: "Phone",
-    value: "9862766994",
+    value: "+977 9862766994",
     href: "tel:+9779862766994",
   },
   {
@@ -130,7 +130,7 @@ const faqs = [
   {
     question: "How can I contact Rejish Khanal for SEO services?",
     answer:
-      "You can contact Rejish Khanal through the contact form, email at contact@rejishkhanal.com.np, or phone at 9862766994. You can ask about SEO audits, technical SEO, local SEO, AEO, GEO, Core Web Vitals, and web development projects.",
+      "You can contact Rejish Khanal through the contact form, email at contact@rejishkhanal.com.np, or phone at +977 9862766994. You can ask about SEO audits, technical SEO, local SEO, AEO, GEO, Core Web Vitals, and web development projects.",
   },
   {
     question: "Do you provide SEO consultation in Nepal?",

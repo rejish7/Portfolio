@@ -79,8 +79,8 @@ export function AboutSEODevelopment() {
             <p>
               My development experience helps me trace these symptoms back to their
               technical causes. I work with technologies including Next.js, React,
-              TypeScript, Django, Laravel, PHP, PostgreSQL, MySQL, Redis, Cloudflare,
-              and Vercel.
+              Vue.js, TypeScript, Django, FastAPI, Laravel, WordPress, PHP,
+              PostgreSQL, MySQL, Redis, Cloudflare, and Vercel.
             </p>
             <p>
               The goal is not to rebuild a website unnecessarily. It is to identify the

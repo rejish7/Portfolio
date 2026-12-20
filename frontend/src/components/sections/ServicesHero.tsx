@@ -59,7 +59,7 @@ const diagnosticProblems = [
     label: "Client-side rendering gaps",
     icon: RefreshCw,
     recommendation:
-      "JavaScript-heavy SPAs where content is invisible to crawlers or AI scrapers. I implement SSR, ISR, or pre-rendering with Next.js or Django templates to guarantee server-rendered HTML.",
+      "JavaScript-heavy SPAs where content is invisible to crawlers or AI scrapers. I implement SSR, ISR, or pre-rendering with Next.js or Django templates to ensure server-rendered HTML.",
     service: "JavaScript SEO & SSR Implementation",
     href: "#js-seo",
   },

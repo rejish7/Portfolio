@@ -2,7 +2,7 @@
 
 ## About Rejish Khanal
 
-Rejish Khanal is an independent Technical SEO Expert and Full-Stack Developer based in Kathmandu, Nepal. He helps businesses improve organic visibility through technical SEO audits, schema markup, Core Web Vitals optimization, and full-stack web development using Django, Laravel, and Next.js. He previously worked as an SEO Specialist at Gripas Marketing and E-Prabidhi Pvt. Ltd.
+Rejish Khanal is a Technical SEO Expert and Full-Stack Developer based in Kathmandu, Nepal. He helps businesses improve organic visibility through technical SEO audits, schema markup, Core Web Vitals optimization, and full-stack web development using Next.js, Django, FastAPI, Laravel, and PHP. He is currently SEO Strategist at ARKSH Group (since October 2026); previously SEO Specialist at Gripas Marketing and E-Prabidhi Pvt. Ltd.
 
 ## Services
 
@@ -19,6 +19,7 @@ Rejish Khanal is an independent Technical SEO Expert and Full-Stack Developer ba
 ### Web Development Services
 - Next.js development with SEO optimization
 - Django backend development
+- FastAPI backend development
 - Laravel and PHP development
 - Vue.js frontend development
 - PostgreSQL and MySQL databases
@@ -67,6 +68,9 @@ Rejish Khanal is an independent Technical SEO Expert and Full-Stack Developer ba
 - Core Web Vitals: https://rejishkhanal.com.np/core-web-vitals-optimization
 - Web Development: https://rejishkhanal.com.np/web-development-nepal
 - Next.js SEO: https://rejishkhanal.com.np/nextjs-seo-services
+- AEO Expert: https://rejishkhanal.com.np/aeo-expert-nepal
+- GEO Expert: https://rejishkhanal.com.np/geo-expert-nepal
+- Case Studies: https://rejishkhanal.com.np/case-studies
 - Django Developer: https://rejishkhanal.com.np/django-developer-nepal
 - Laravel Developer: https://rejishkhanal.com.np/laravel-developer-nepal
 

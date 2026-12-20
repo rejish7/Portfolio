@@ -120,7 +120,7 @@ export function HomepageCTA() {
                       Response Time
                     </p>
                     <p className="text-sm font-medium text-foreground">
-                      Within 24 business hours
+                      Within 24–48 hours
                     </p>
                   </div>
                 </div>

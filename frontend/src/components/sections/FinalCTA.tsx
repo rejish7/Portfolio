@@ -110,7 +110,7 @@ export function FinalCTA() {
             >
               <span className="flex items-center gap-1.5">
                 <Clock className="h-4 w-4 text-green-600 dark:text-green-400" />
-                Response within 24 business hours
+                Response within 24–48 hours
               </span>
               <span className="flex items-center gap-1.5">
                 <Handshake className="h-4 w-4 text-green-600 dark:text-green-400" />

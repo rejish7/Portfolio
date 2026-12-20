@@ -19,7 +19,7 @@ const faqs = [
   {
     question: "Is Rejish Khanal an AEO expert in Nepal?",
     answer:
-      "Rejish provides Answer Engine Optimization as part of a broader technical SEO approach. His work focuses on direct answers, semantic HTML, entity clarity, factual consistency, structured data, internal linking, and crawler accessibility.",
+      "Yes. Rejish provides Answer Engine Optimization as part of a broader technical SEO approach. His work focuses on direct answers, semantic HTML, entity clarity, factual consistency, structured data, internal linking, and crawler accessibility.",
   },
   {
     question: "Does Rejish Khanal offer GEO services?",
@@ -44,7 +44,7 @@ const faqs = [
   {
     question: "What technologies does Rejish Khanal work with?",
     answer:
-      "Rejish works with Next.js, React, TypeScript, JavaScript, Python, Django, PHP, Laravel, PostgreSQL, MySQL, Redis, Cloudflare, Vercel, Git, and GitHub. He also uses Google Search Console, GA4, Screaming Frog, Sitebulb, Ahrefs, Lighthouse, and Chrome DevTools.",
+      "Rejish works with Next.js, React, Vue.js, TypeScript, JavaScript, Python, Django, FastAPI, PHP, Laravel, WordPress, Node.js, PostgreSQL, MySQL, Redis, Cloudflare, Vercel, Git, and GitHub. He also uses Google Search Console, GA4, Screaming Frog, Sitebulb, Ahrefs, SEMrush, Lighthouse, and Chrome DevTools.",
   },
   {
     question: "Where is Rejish Khanal based?",

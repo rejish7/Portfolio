@@ -125,7 +125,7 @@ export default async function Home() {
     description:
       "Rejish Khanal is an SEO expert and web developer in Nepal providing technical SEO, AEO, GEO, Core Web Vitals, audits, and development.",
     email: "contact@rejishkhanal.com.np",
-    telephone: "9862766994",
+    telephone: "+977-9862766994",
     areaServed: [
       { "@type": "Country", name: "Nepal" },
       { "@type": "Country", name: "United States" },

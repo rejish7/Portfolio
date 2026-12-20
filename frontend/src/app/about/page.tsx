@@ -111,7 +111,7 @@ export default function AboutPage() {
       name: "Rejish Khanal",
       url: "https://rejishkhanal.com.np/about",
     },
-    licence: "https://rejishkhanal.com.np/privacy-policy",
+    license: "https://rejishkhanal.com.np/privacy-policy",
     about: {
       "@type": "Person",
       name: "Rejish Khanal",
@@ -144,7 +144,7 @@ export default function AboutPage() {
         name: "Is Rejish Khanal an AEO expert in Nepal?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Rejish provides Answer Engine Optimization as part of a broader technical SEO approach. His work focuses on direct answers, semantic HTML, entity clarity, factual consistency, structured data, internal linking, and crawler accessibility.",
+          text: "Yes. Rejish provides Answer Engine Optimization as part of a broader technical SEO approach. His work focuses on direct answers, semantic HTML, entity clarity, factual consistency, structured data, internal linking, and crawler accessibility.",
         },
       },
       {
@@ -184,7 +184,7 @@ export default function AboutPage() {
         name: "What technologies does Rejish Khanal work with?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Rejish works with Next.js, React, TypeScript, JavaScript, Python, Django, PHP, Laravel, PostgreSQL, MySQL, Redis, Cloudflare, Vercel, Git, and GitHub. He also uses Google Search Console, GA4, Screaming Frog, Sitebulb, Ahrefs, Lighthouse, and Chrome DevTools.",
+          text: "Rejish works with Next.js, React, Vue.js, TypeScript, JavaScript, Python, Django, FastAPI, PHP, Laravel, WordPress, Node.js, PostgreSQL, MySQL, Redis, Cloudflare, Vercel, Git, and GitHub. He also uses Google Search Console, GA4, Screaming Frog, Sitebulb, Ahrefs, SEMrush, Lighthouse, and Chrome DevTools.",
         },
       },
       {

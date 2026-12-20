@@ -27,7 +27,7 @@ const timeline = [
     company: "E-Prabidhi Pvt. Ltd.",
     location: "Kathmandu, Nepal",
     description:
-      "Combined SEO work with practical website development. Responsibilities included technical improvements, on-page optimization, website performance, backend refinement, database query optimization, and search-friendly implementation using Django, Laravel, PHP, and related technologies.",
+      "Combined SEO work with practical website development, delivering an estimated 40–60% increase in organic traffic across e-commerce client projects. Responsibilities included technical improvements, on-page optimization, website performance, backend refinement, database query optimization, and search-friendly implementation using Django, Laravel, PHP, and related technologies.",
   },
   {
     period: "September 2024 – March 2025",
@@ -107,9 +107,9 @@ export function AboutTimeline() {
               Zero Subcontracting
             </span>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              100% transparent track record. When you engage Rejish Khanal, you collaborate directly
-              with an experienced engineer and SEO expert, not junior account managers or
-              delegated offshore pools.
+              When you engage Rejish Khanal directly, you collaborate with an experienced
+              engineer and SEO expert, not junior account managers or delegated offshore
+              pools.
             </p>
           </motion.div>
         </div>

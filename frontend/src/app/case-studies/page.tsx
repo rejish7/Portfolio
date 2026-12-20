@@ -176,8 +176,9 @@ export default function CaseStudiesPage() {
           </span>
           <h1 className="text-4xl sm:text-5xl font-bold mb-6">Case Studies & Results</h1>
           <p className="text-xl text-muted-foreground mb-8">
-            Real projects with real results. Every headline number below is pulled from
-            Google Search Console. See how I&apos;ve helped businesses improve their technical
+            Real projects with real results. The first two case studies below publish
+            verified Google Search Console data; the remaining studies summarize
+            technical, performance and local-search outcomes. See how I&apos;ve helped businesses improve their technical
             SEO, rankings, traffic, and conversions.
           </p>
         </div>

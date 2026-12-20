@@ -62,7 +62,7 @@ const techStacks = [
             {
                 name: "HTML5 & CSS",
                 description:
-                    "Semantic HTML5 for accessibility and SEO. Modern CSS with Tailwind CSS for responsive, maintable styling. Mobile-first approach ensuring great performance on all devices.",
+                    "Semantic HTML5 for accessibility and SEO. Modern CSS with Tailwind CSS for responsive, maintainable styling. Mobile-first approach ensuring great performance on all devices.",
                 expertise: "Expert",
                 use: "Foundation of all web applications, responsive design",
             },
