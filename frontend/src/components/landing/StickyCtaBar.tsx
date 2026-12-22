@@ -58,7 +58,7 @@ export function StickyCtaBar() {
           size="lg"
           className="h-12 w-full text-base"
         >
-          Get My Website Quote — US$500
+          Get My Website Quote — $500
           <ArrowRight className="ml-2 h-4 w-4" aria-hidden />
         </TrackedCta>
       </div>

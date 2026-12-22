@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "Website Development Australia — professional business websites from US$500";
+  "Website Development Australia — professional business websites from $500";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export const runtime = "edge";
@@ -47,7 +47,7 @@ export default function Image() {
         >
           <span>Professional Business Websites</span>
           <span>
-            Starting at <span style={{ color: "#facc15" }}>US$500</span>
+            Starting at <span style={{ color: "#facc15" }}>$500</span>
           </span>
         </div>
         <div

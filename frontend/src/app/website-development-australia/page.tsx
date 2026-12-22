@@ -30,9 +30,9 @@ import { fetchProjects } from "@/lib/projects";
 import type { Project } from "@/lib/types";
 
 const PAGE_URL = "https://rejishkhanal.com.np/website-development-australia";
-const PAGE_TITLE = "Website Development Australia | From US$500";
+const PAGE_TITLE = "Website Development Australia | From $500";
 const PAGE_DESCRIPTION =
-  "Professional business websites for Australian small businesses. Get responsive web development and essential SEO setup from US$500.";
+  "Professional business websites for Australian small businesses. Get responsive web development and essential SEO setup from $500.";
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     "website development Australia",
     "small business website Australia",
     "affordable website development",
-    "business website from US$500",
+    "business website from $500",
     "website with SEO setup",
   ],
   alternates: { canonical: PAGE_URL },
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
         url: `${PAGE_URL}/opengraph-image`,
         width: 1200,
         height: 630,
-        alt: "Website Development Australia — professional business websites from US$500",
+        alt: "Website Development Australia — professional business websites from $500",
       },
     ],
   },
@@ -196,7 +196,7 @@ const steps = [
 
 const faqs = [
   {
-    question: "What is included in the US$500 website package?",
+    question: "What is included in the $500 website package?",
     answer:
       "The starting package covers up to 5 responsive pages with a modern professional design, a contact form, and essential SEO setup: SEO titles and meta descriptions, an XML sitemap, robots.txt configuration, Google Search Console and Google Analytics 4 setup, and basic relevant structured data. It also includes two rounds of revisions and deployment assistance. Final pricing depends on your project requirements, and anything beyond this scope is quoted upfront before work begins.",
   },
@@ -218,7 +218,7 @@ const faqs = [
   {
     question: "Can you redesign my existing website?",
     answer:
-      "Yes. Website redesigns are quoted like new website projects. If your requirements fit the starting package scope, pricing starts at US$500. Anything beyond that scope is quoted clearly before work begins, so there are no surprises.",
+      "Yes. Website redesigns are quoted like new website projects. If your requirements fit the starting package scope, pricing starts at $500. Anything beyond that scope is quoted clearly before work begins, so there are no surprises.",
   },
   {
     question: "Do you work with Australian businesses remotely?",
@@ -309,7 +309,7 @@ export default async function WebsiteDevelopmentAustraliaPage() {
             </p>
             <h1 className="text-4xl font-bold leading-[1.12] tracking-tight sm:text-5xl lg:text-6xl">
               Professional Business Websites Starting at{" "}
-              <span className="text-primary">US$500</span>
+              <span className="text-primary">$500</span>
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
               Get a modern, mobile-friendly business website with essential
@@ -340,7 +340,7 @@ export default async function WebsiteDevelopmentAustraliaPage() {
 
             <p className="mt-10">
               <span className="text-4xl font-bold tracking-tight sm:text-5xl">
-                US$500
+                $500
               </span>{" "}
               <span className="ml-1 text-sm font-medium text-muted-foreground sm:text-base">
                 one-time starting price
@@ -435,7 +435,7 @@ export default async function WebsiteDevelopmentAustraliaPage() {
                   Starting at
                 </span>
                 <span className="text-3xl font-bold tracking-tight text-primary sm:text-4xl">
-                  US$500
+                  $500
                 </span>
                 <span className="block text-xs text-muted-foreground">
                   one-time · final price depends on requirements
@@ -683,7 +683,7 @@ export default async function WebsiteDevelopmentAustraliaPage() {
               <ul className="mt-8 space-y-4">
                 {[
                   "Free quote, confirmed before any work begins",
-                  "Starting package US$500 one-time — final price depends on your requirements",
+                  "Starting package $500 one-time — final price depends on your requirements",
                   "You deal directly with me, from first message to launch",
                 ].map((point) => (
                   <li key={point} className="flex items-start gap-3 text-sm leading-relaxed sm:text-base">

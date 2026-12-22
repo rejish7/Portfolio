@@ -56,7 +56,7 @@ function buildLeadMessage(fields: {
     "Project details:",
     fields.details.trim() || "Not provided",
     "",
-    "Package acknowledgement: I understand the Business Website Launch package starts at US$500 (one-time) and final pricing depends on project requirements.",
+    "Package acknowledgement: I understand the Business Website Launch package starts at $500 (one-time) and final pricing depends on project requirements.",
   ];
 
   const utmLine = UTM_KEYS.filter((key) => fields.utm[key])
@@ -179,7 +179,7 @@ export function AustraliaLeadForm() {
         <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-muted-foreground">
           I&apos;ll reply to your email with a clear, personalised quote for
           your business website. The Business Website Launch package starts
-          at US$500 one-time; your exact price depends on your project
+          at $500 one-time; your exact price depends on your project
           requirements.
         </p>
       </div>
@@ -355,7 +355,7 @@ export function AustraliaLeadForm() {
         />
         <label htmlFor="au-ack" className="cursor-pointer text-sm leading-relaxed">
           I understand the Business Website Launch package starts at{" "}
-          <strong>US$500 one-time</strong>, and final pricing depends on my
+          <strong>$500 one-time</strong>, and final pricing depends on my
           project requirements.
         </label>
       </div>
