@@ -46,6 +46,7 @@ const staticPages: { path: string; lastModified: string }[] = [
   { path: "/seo-specialist-uk-technical-seo-wordpress", lastModified: "2026-09-23" },
   { path: "/nextjs-seo-services", lastModified: "2026-09-23" },
   { path: "/web-development-nepal", lastModified: "2026-09-23" },
+  { path: "/website-development-australia", lastModified: "2026-12-22" },
   { path: "/django-developer-nepal", lastModified: "2026-05-31" },
   { path: "/laravel-developer-nepal", lastModified: "2026-05-31" },
 ];
