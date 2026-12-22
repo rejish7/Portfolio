@@ -1,16 +1,69 @@
 import nodemailer from "nodemailer";
 import { clientConfirmationTemplate, notificationTemplate, clientConfirmationText, notificationText } from "./emailTemplates";
 
+const truncate = (value, max) =>
+  typeof value === "string" ? value.trim().slice(0, max) : undefined;
+
+// Best-effort MongoDB save (portfolio DB, `contacts` collection) so a lead
+// is never lost if email delivery fails. Failures are logged, not fatal.
+async function saveContactToDb(doc) {
+  if (!process.env.MONGODB_URI) {
+    console.log("[CONTACT] MONGODB_URI not set, skipping DB save");
+    return;
+  }
+  try {
+    const { connectToDatabase } = await import("@/lib/mongodb");
+    const { Contact } = await import("@/models/Contact");
+    await connectToDatabase();
+    await Contact.create(doc);
+    console.log("[CONTACT] Saved submission to MongoDB (contacts)");
+  } catch (err) {
+    console.error("[CONTACT] MongoDB save failed:", err.message);
+  }
+}
+
 export async function POST(req) {
   console.log("[CONTACT] Hit /api/contact", { method: req.method, url: req.url });
   try {
-    const { name, email, message } = await req.json();
+    const body = await req.json();
+    const { name, email, message, source, businessType, requirement, existingUrl, details, utm, website } = body;
     console.log("[CONTACT] Received:", { name, email });
+
+    // Honeypot filled = bot: pretend success, store/send nothing.
+    if (typeof website === "string" && website.trim()) {
+      console.log("[CONTACT] Honeypot triggered, dropping submission");
+      return Response.json({ success: true, message: "Message sent successfully!" });
+    }
 
     if (!name || !email || !message) {
       console.log("[CONTACT] Missing fields");
       return Response.json({ error: "Missing fields" }, { status: 400 });
     }
+
+    if (typeof email !== "string" || !email.includes("@")) {
+      console.log("[CONTACT] Invalid email");
+      return Response.json({ error: "Invalid email" }, { status: 400 });
+    }
+
+    await saveContactToDb({
+      name: truncate(name, 200),
+      email: truncate(email, 254),
+      message: truncate(message, 10000),
+      source: truncate(source, 100),
+      businessType: truncate(businessType, 200),
+      requirement: truncate(requirement, 100),
+      existingUrl: truncate(existingUrl, 500),
+      details: truncate(details, 5000),
+      utm:
+        utm && typeof utm === "object"
+          ? {
+              source: truncate(utm.utm_source ?? utm.source, 200),
+              medium: truncate(utm.utm_medium ?? utm.medium, 200),
+              campaign: truncate(utm.utm_campaign ?? utm.campaign, 200),
+              content: truncate(utm.utm_content ?? utm.content, 200),
+            }
+          : undefined,
+    });
 
     if (!process.env.GMAIL_USER || !process.env.GMAIL_APP_PASSWORD || !process.env.CONTACT_TO_EMAIL) {
       console.error("[CONTACT] Missing env vars:", {

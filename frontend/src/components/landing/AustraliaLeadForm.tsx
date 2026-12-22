@@ -6,7 +6,6 @@ import { AlertCircle, ArrowRight, CheckCircle2, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { contactAPI } from "@/lib/api";
 import { trackFormStart, trackFormSubmit, trackLead } from "@/lib/tracking";
 import { cn } from "@/lib/utils";
 
@@ -35,9 +34,10 @@ function readUtmParams(): UtmParams {
 }
 
 /**
- * Composes the lead into the `message` field of the existing contact API
- * (POST /api/contact emails the owner and sends the lead a confirmation),
- * so the backend route needs no changes.
+ * Sends to the existing contact API (POST /api/contact), which stores the
+ * submission in MongoDB (`contacts`) and emails the owner + a confirmation
+ * to the lead. The human-readable `message` is composed for the email,
+ * and the structured fields are stored alongside it in the database.
  */
 function buildLeadMessage(fields: {
   businessType: string;
@@ -118,19 +118,36 @@ export function AustraliaLeadForm() {
     trackFormSubmit();
     setStatus("loading");
 
-    const response = await contactAPI.submit({
-      name: name.trim(),
-      email: email.trim(),
-      message: buildLeadMessage({
-        businessType: businessType.trim(),
-        requirement,
-        existingUrl,
-        details,
-        utm: utmRef.current,
-      }),
-    });
+    let success = false;
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: name.trim(),
+          email: email.trim(),
+          message: buildLeadMessage({
+            businessType: businessType.trim(),
+            requirement,
+            existingUrl,
+            details,
+            utm: utmRef.current,
+          }),
+          source: "website-development-australia",
+          businessType: businessType.trim(),
+          requirement,
+          existingUrl: existingUrl.trim(),
+          details: details.trim(),
+          utm: utmRef.current,
+          website: honeypot,
+        }),
+      });
+      success = response.ok;
+    } catch {
+      success = false;
+    }
 
-    if (response.success) {
+    if (success) {
       setStatus("success");
       if (!leadTrackedRef.current) {
         leadTrackedRef.current = true;
