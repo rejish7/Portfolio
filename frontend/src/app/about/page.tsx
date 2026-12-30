@@ -112,6 +112,14 @@ export default function AboutPage() {
       url: "https://rejishkhanal.com.np/about",
     },
     license: "https://rejishkhanal.com.np/privacy-policy",
+    acquireLicensePage: "https://rejishkhanal.com.np/contact",
+    creditText: "Rejish Khanal",
+    copyrightNotice: "© 2026 Rejish Khanal",
+    creator: {
+      "@type": "Person",
+      name: "Rejish Khanal",
+      url: "https://rejishkhanal.com.np/about",
+    },
     about: {
       "@type": "Person",
       name: "Rejish Khanal",
