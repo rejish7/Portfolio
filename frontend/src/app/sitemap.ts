@@ -15,8 +15,8 @@ export const revalidate = 3600;
  * Update the date only when the page's main content changes.
  */
 const staticPages: { path: string; lastModified: string }[] = [
-  { path: "/", lastModified: "2026-12-20" },
-  { path: "/about", lastModified: "2026-12-20" },
+  { path: "/", lastModified: "2026-12-30" },
+  { path: "/about", lastModified: "2026-12-30" },
   { path: "/services", lastModified: "2026-12-20" },
   { path: "/tools", lastModified: "2026-09-21" },
   { path: "/tools/core-web-vitals-checker", lastModified: "2026-09-23" },
@@ -28,14 +28,14 @@ const staticPages: { path: string; lastModified: string }[] = [
   { path: "/case-studies/local-seo-restaurant", lastModified: "2026-12-20" },
   { path: "/tech-stack", lastModified: "2026-12-20" },
   { path: "/projects", lastModified: "2026-09-19" },
-  { path: "/blog", lastModified: "2026-09-23" },
+  { path: "/blog", lastModified: "2026-12-30" },
   { path: "/free-seo-review", lastModified: "2026-09-05" },
   { path: "/contact", lastModified: "2026-12-20" },
   { path: "/privacy-policy", lastModified: "2026-08-29" },
-  { path: "/seo-expert-nepal", lastModified: "2026-11-10" },
+  { path: "/seo-expert-nepal", lastModified: "2026-12-30" },
   { path: "/technical-seo-expert-nepal", lastModified: "2026-11-10" },
   { path: "/aeo-expert-nepal", lastModified: "2026-09-23" },
-  { path: "/geo-expert-nepal", lastModified: "2026-11-10" },
+  { path: "/geo-expert-nepal", lastModified: "2026-12-30" },
   { path: "/seo-audit-nepal", lastModified: "2026-09-23" },
   { path: "/google-search-console-expert-nepal", lastModified: "2026-09-23" },
   { path: "/core-web-vitals-optimization", lastModified: "2026-09-23" },

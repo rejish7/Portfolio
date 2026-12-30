@@ -25,6 +25,7 @@ export const metadata: Metadata = {
     url: "https://rejishkhanal.com.np/laravel-developer-nepal",
     siteName: "Rejish Khanal",
     type: "website",
+    images: [{ url: "https://rejishkhanal.com.np/assets/images/rejish-khanal-seo-expert-in-nepal.webp", width: 1536, height: 1536, alt: "Rejish Khanal, Technical SEO Expert" }],
   },
   twitter: {
     card: "summary_large_image",

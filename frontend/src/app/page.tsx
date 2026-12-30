@@ -95,7 +95,8 @@ async function getRecentBlogs(): Promise<BlogPost[]> {
         slug: (post.slug || post._id) as string,
         title: post.title as string,
         excerpt: post.excerpt as string,
-        content: post.content as string,
+        // Cards render metadata only; keep full bodies out of the homepage payload.
+        content: "",
         image: post.image as string,
         publishedAt: post.publishedAt as string,
         updatedAt: post.updatedAt as string,

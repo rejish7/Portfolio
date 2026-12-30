@@ -107,7 +107,7 @@ const services = [
     ],
     icon: Globe2,
     href: "/geo-expert-nepal",
-    cta: "Learn about GEO optimization",
+    cta: "Learn about GEO expert in Nepal",
   },
   {
     title: "SEO-Friendly Web Development",

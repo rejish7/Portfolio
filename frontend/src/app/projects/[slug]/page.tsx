@@ -90,13 +90,17 @@ export async function generateMetadata({
       url: `${projectsBaseUrl}/projects/${slug}`,
       siteName: "Rejish Khanal",
       type: "article",
-      images: project.image ? [{ url: project.image, alt: project.imageAlt || project.title }] : [],
+      images: project.image
+        ? [{ url: project.image, alt: project.imageAlt || project.title }]
+        : [{ url: "https://rejishkhanal.com.np/assets/images/rejish-khanal-seo-expert-in-nepal.webp", width: 1536, height: 1536, alt: "Rejish Khanal, Technical SEO Expert" }],
     },
     twitter: {
       card: "summary_large_image",
       title: `${title} | Rejish Khanal`,
       description,
-      images: project.image ? [project.image] : [],
+      images: project.image
+        ? [project.image]
+        : ["https://rejishkhanal.com.np/assets/images/rejish-khanal-seo-expert-in-nepal.webp"],
     },
   };
 }

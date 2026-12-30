@@ -53,13 +53,13 @@ export const metadata: Metadata = {
         url: "https://rejishkhanal.com.np/assets/images/rejish-khanal-seo-expert-in-nepal.webp",
         width: 1536,
         height: 1536,
-        alt: "Rejish Khanal — SEO expert in Nepal",
+        alt: "Rejish Khanal, Technical SEO Expert",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "About Rejish Khanal | Technical SEO Expert in Nepal",
+    title: "About Rejish Khanal | SEO and Web Development",
       description:
         "Learn about Rejish Khanal, a technical SEO expert and full-stack developer in Kathmandu specializing in technical SEO, AEO, GEO, Core Web Vitals and JavaScript SEO.",
     images: ["https://rejishkhanal.com.np/assets/images/rejish-khanal-seo-expert-in-nepal.webp"],
@@ -101,7 +101,7 @@ export default function AboutPage() {
     url: "https://rejishkhanal.com.np/assets/images/rejish-khanal-seo-expert-in-nepal.webp",
     width: 1536,
     height: 1536,
-    caption: "Rejish Khanal — SEO expert in Nepal",
+    caption: "Rejish Khanal, Technical SEO Expert",
     contentUrl:
       "https://rejishkhanal.com.np/assets/images/rejish-khanal-seo-expert-in-nepal.webp",
     thumbnail:
@@ -115,7 +115,7 @@ export default function AboutPage() {
     about: {
       "@type": "Person",
       name: "Rejish Khanal",
-      jobTitle: "SEO Expert in Nepal",
+      jobTitle: "Technical SEO Expert",
     },
   };
 

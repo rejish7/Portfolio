@@ -226,6 +226,11 @@ const faqs = [
       "A GEO expert reviews how clearly your business, services and content are understood by generative search systems, then improves the pages, entities and supporting evidence behind that understanding. The work covers technical checks, content structure, internal links and repeatable visibility testing.",
   },
   {
+    question: "GEO expert in Nepal or SEO expert in Nepal: which do you need?",
+    answer:
+      "Start with an SEO expert in Nepal if you need traditional Google visibility from crawling, indexing, relevance and authority. Add GEO work when your buyers also discover providers through ChatGPT Search, Perplexity and Google AI Overviews, because GEO depends on the same technical foundation. Most engagements combine both, with SEO first and GEO measured separately on agreed test queries.",
+  },
+  {
     question: "How is GEO different from traditional SEO?",
     answer:
       "SEO improves visibility in traditional search results through crawling, indexing, relevance and authority. GEO focuses on how content and entities are retrieved, understood and potentially cited inside generated answers, and it relies on the same technical foundation.",

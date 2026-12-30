@@ -355,13 +355,28 @@ export async function generateMetadata({
               },
             ],
           }
-        : {}),
+        : {
+            images: [
+              {
+                url: `${baseUrl}/assets/images/rejish-khanal-seo-expert-in-nepal.webp`,
+                width: 1536,
+                height: 1536,
+                alt: "Rejish Khanal, Technical SEO Expert",
+              },
+            ],
+          }),
     },
     twitter: {
       card: "summary_large_image",
       title: `${study.title} | Rejish Khanal`,
       description: study.description,
-      ...(ogImage ? { images: [`${baseUrl}${ogImage.src}`] } : {}),
+      ...(ogImage
+        ? { images: [`${baseUrl}${ogImage.src}`] }
+        : {
+            images: [
+              `${baseUrl}/assets/images/rejish-khanal-seo-expert-in-nepal.webp`,
+            ],
+          }),
     },
   };
 }

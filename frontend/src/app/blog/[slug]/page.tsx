@@ -80,6 +80,8 @@ export async function generateMetadata({
   }
 
   const canonicalUrl = `https://rejishkhanal.com.np/blog/${slug}`;
+  const fallbackImage =
+    "https://rejishkhanal.com.np/assets/images/rejish-khanal-seo-expert-in-nepal.webp";
   const brandSuffix = /\s*\|\s*Rejish Khanal$/i;
   const BRAND = "| Rejish Khanal";
   const stopWords = new Set([
@@ -130,7 +132,7 @@ export async function generateMetadata({
         ? [{ url: post.seo.ogImage }]
         : post.image
           ? [{ url: post.image }]
-          : [],
+          : [{ url: fallbackImage, width: 1536, height: 1536, alt: "Rejish Khanal, Technical SEO Expert" }],
     },
     twitter: {
       card: "summary_large_image",
@@ -141,7 +143,7 @@ export async function generateMetadata({
         ? [post.seo.ogImage]
         : post.image
           ? [post.image]
-          : ["https://rejishkhanal.com.np/og-image.jpg"],
+          : [fallbackImage],
     },
   };
 }

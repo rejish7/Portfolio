@@ -56,6 +56,7 @@ export const metadata: Metadata = {
     siteName: "Rejish Khanal",
     type: "website",
     locale: "en_US",
+    images: [{ url: "https://rejishkhanal.com.np/assets/images/rejish-khanal-seo-expert-in-nepal.webp", width: 1536, height: 1536, alt: "Rejish Khanal, Technical SEO Expert" }],
   },
   twitter: {
     card: "summary_large_image",

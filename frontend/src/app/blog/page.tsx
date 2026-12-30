@@ -37,6 +37,7 @@ export const metadata: Metadata = {
     siteName: "Rejish Khanal",
     type: "website",
     locale: "en_US",
+    images: [{ url: "https://rejishkhanal.com.np/assets/images/rejish-khanal-seo-expert-in-nepal.webp", width: 1536, height: 1536, alt: "Rejish Khanal, Technical SEO Expert" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -52,6 +53,17 @@ export const metadata: Metadata = {
 export const revalidate = 60;
 
 const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "https://api.rejishkhanal.com.np";
+
+// Blog posts permanently redirected to service pages (see redirects() in
+// next.config.ts and sitemap.ts). Never list them: cards would link through
+// a 301 instead of to the final page.
+const REDIRECTED_BLOG_SLUGS = new Set([
+  "top-seo-expert-nepal-best-seo-freelancer",
+  "freelance-seo-web-developer-nepal-2026",
+  "seo-specialist-in-kathmandu-nepal",
+  "seo-expert-kathmandu-nepal-aeo-geo-technical-seo",
+  "how-to-hire-remote-seo-expert",
+]);
 
 async function getBlogs(): Promise<BlogPost[]> {
   for (let attempt = 1; attempt <= 3; attempt++) {
@@ -74,12 +86,14 @@ async function getBlogs(): Promise<BlogPost[]> {
         return [];
       }
 
+      // Cards render title/excerpt/metadata only. Dropping the full body here
+      // keeps every post's content out of the listing HTML/RSC payload.
       return data.map((post: any) => ({
         id: post._id || post.id,
         slug: post.slug || post._id,
         title: post.title,
         excerpt: post.excerpt,
-        content: post.content,
+        content: "",
         image: post.image,
         publishedAt: post.publishedAt,
         updatedAt: post.updatedAt,
@@ -87,7 +101,7 @@ async function getBlogs(): Promise<BlogPost[]> {
         tags: post.tags,
         author: post.author,
         seo: post.seo,
-      }));
+      })).filter((post) => !REDIRECTED_BLOG_SLUGS.has(post.slug));
     } catch (error) {
       console.error(`Failed to fetch blogs (attempt ${attempt}):`, error);
       if (attempt < 3) continue;
@@ -225,7 +239,7 @@ export default async function BlogPage() {
       title: "AEO and GEO",
       description:
         "Answer Engine Optimization, Generative Engine Optimization, AI search visibility, and structured content.",
-      href: "/seo-expert-nepal",
+      href: "/geo-expert-nepal",
     },
   ];
 

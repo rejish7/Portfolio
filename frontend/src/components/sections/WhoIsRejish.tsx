@@ -19,7 +19,7 @@ export function WhoIsRejish() {
             WHO IS REJISH KHANAL?
           </span>
           <h2 className="text-3xl sm:text-4xl font-bold text-foreground">
-            The Technical SEO Expert in Nepal Businesses Trust
+            The Technical SEO Expert Businesses Trust
           </h2>
         </motion.div>
 
@@ -31,9 +31,16 @@ export function WhoIsRejish() {
           className="mt-10 space-y-6"
         >
           <p className="text-lg text-muted-foreground">
-            Rejish Khanal is a technical SEO expert based in Kathmandu,
-            Nepal. He helps businesses improve their Google rankings through site
-            audits, speed optimization, and structured data implementation.
+            Rejish Khanal is an{" "}
+            <Link
+              href="/seo-expert-nepal"
+              className="text-primary font-medium hover:underline"
+            >
+              SEO expert in Nepal
+            </Link>{" "}
+            based in Kathmandu, specializing in technical SEO. He helps
+            businesses improve their Google rankings through site audits, speed
+            optimization, and structured data implementation.
           </p>
           <p className="text-lg text-muted-foreground">
             He also specializes in AEO (Answer Engine Optimization) and GEO

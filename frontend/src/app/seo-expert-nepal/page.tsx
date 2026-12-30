@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "Work with Rejish Khanal, an SEO expert in Nepal providing technical SEO, content optimization, local SEO, AEO, GEO, and search strategy.",
   keywords: [
     "SEO expert in Nepal",
+    "SEO specialist in Nepal",
     "SEO expert in Kathmandu",
     "SEO freelancer in Nepal",
     "SEO consultant in Nepal",
@@ -152,6 +153,11 @@ export default function SEOExpertPage() {
       question: "Who is an SEO expert in Nepal?",
       answer:
         "An SEO expert in Nepal is a professional who helps businesses improve their visibility on Google and other search platforms through technical SEO, content optimization, local SEO, keyword research, and performance tracking. I help Nepali businesses and international clients build search-friendly websites that attract qualified organic traffic.",
+    },
+    {
+      question: "What is the difference between an SEO expert and an SEO specialist in Nepal?",
+      answer:
+        "The titles describe the same role. An SEO specialist in Nepal is a professional who improves search visibility through technical SEO, content optimization, local SEO, and performance tracking, the same work described as SEO expert services. On this site, SEO expert in Nepal and SEO specialist in Nepal refer to one service, delivered by Rejish Khanal with direct technical implementation.",
     },
     {
       question: "Why should I hire an SEO expert in Kathmandu?",
@@ -567,12 +573,12 @@ export default function SEOExpertPage() {
               Engine Optimization, focuses on improving your visibility in
               AI-powered search environments where platforms summarize
               information from multiple sources. For dedicated GEO consulting,
-              see my{" "}
+              work with a{" "}
               <Link
                 href="/geo-expert-nepal"
                 className="text-primary font-medium hover:underline"
               >
-                Generative Engine Optimization services
+                GEO expert in Nepal
               </Link>
               .
             </p>
